@@ -6,5 +6,7 @@
 ## Author
 
 Sebastian Arboleda Botero
+
 correo: sarboledabotero@gmail.com
+
 linkedin: linkedin.com/in/sarboledab/
