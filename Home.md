@@ -1,1 +1,4 @@
 1. [Navbar component](https://github.com/SarboledaB/meli-challenge/wiki/Navbar-Component)
+1. [Breadcrumb component](https://github.com/SarboledaB/meli-challenge/wiki/Breadcrumb-Component)
+1. [PageList component](https://github.com/SarboledaB/meli-challenge/wiki/PageList-Component)
+1. [PageDetails component](https://github.com/SarboledaB/meli-challenge/wiki/PageDetails-Component)
