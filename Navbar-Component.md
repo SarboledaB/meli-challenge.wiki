@@ -5,8 +5,6 @@
 ## **Overview**
 The `Navbar` component serves as a minimal navigation bar, containing the Mercadolibre icon for branding or navigation purposes and a child component for a search bar. It provides a simple, responsive layouty.
 
-Navbar
-
 ## **Usage**
 
 ### Basic Example:
