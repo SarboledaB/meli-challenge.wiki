@@ -53,7 +53,7 @@ List any external libraries, dependencies, or hooks used by the component.
 
 The `ProductItem` component displays the product information and image.
 
-## **Props**
+### **Props**
 A list of props the component accepts, their types, default values, and a short description.
 
 | **Prop**       | **Type**          | **Default**   | **Description**                                                                 |
